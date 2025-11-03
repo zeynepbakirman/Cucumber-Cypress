@@ -4,7 +4,7 @@ source "https://rubygems.org"
 gem "rails", "~> 8.0.4"
 # ...
 # Rspec'i test ortamında kullanmak için güvenli tanım
-gem "rspec-rails", "~> 6.0", groups: [:development, :test]
+gem "rspec-rails", "~> 8.0", groups: [:development, :test]
 # ...# Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
 # Use the Puma web server [https://github.com/puma/puma]
